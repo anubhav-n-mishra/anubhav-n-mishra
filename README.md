@@ -15,6 +15,11 @@ suite. Before that I led a four-person team building an x86 operating system fro
 bootloader up, and wrote a compiler with a real LLVM backend. I mention those two not
 because they pay the bills, but because they are why I am comfortable anywhere in a stack
 
+**Learning tools I built at Amvelt**
+
+- **[SharpTrail](https://github.com/anubhav-n-mishra/sharpTrail)**: Learn C# and .NET with hands-on exercises and a browser playground powered by Roslyn and .NET 10. [Try it live](https://sharp.kuroex.in/#playground).
+- **[RustTrail](https://github.com/anubhav-n-mishra/rusttrail)**: Learn Rust with runnable examples, auto-checked exercises, and a multi-file workspace. Run standard-library Rust offline after saving the compiler.
+
 ---
 
 ## Live, in production
