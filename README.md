@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Anubhav Mishra — Product Engineer. x86 kernels to LLVM compilers to multi-tenant SaaS in production. Dehradun, India. Open to work." src="assets/hero-light.svg">
+  <img alt="Anubhav Mishra — Product Engineer. x86 kernels to self-hosted compilers to multi-tenant SaaS in production. Dehradun, India. Open to work." src="assets/hero-light.svg">
 </picture>
 
 <picture>
@@ -12,7 +12,7 @@ check, some run in a browser tab, and one of them boots off a floppy image in QE
 
 I run engineering at **Amvelt Venture Studios**, where I design and ship the ABS product
 suite. Before that I led a four-person team building an x86 operating system from the
-bootloader up, and wrote a compiler with a real LLVM backend. I mention those two not
+bootloader up, and built GRAN, a self-hosted compiler that emits Rust. I mention those two not
 because they pay the bills, but because they are why I am comfortable anywhere in a stack
 
 **Learning tools I built at Amvelt**
@@ -185,7 +185,7 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 | **[QRiftly](https://github.com/anubhav-n-mishra/Desktop-QR-Scanner)** ⭐10 | Shipped Windows app, distributed as a standalone `.exe`. Popup camera, theming, WiFi auto-connect straight from a QR. Fully offline. | `Python` `OpenCV` `pyzbar` |
 | **[XTTS Voice API](https://github.com/anubhav-n-mishra/xtts-api)** ⭐3 | Production TTS — voice cloning, 17 languages, tiered auth, rate limiting, async job queue, audio caching, usage analytics, admin dashboard. | `FastAPI` `Docker` `Coqui XTTS` |
 | **[ARGON OS](https://github.com/anubhav-n-mishra/AGRAN_OS)** | x86 OS from scratch — bootloader, protected-mode switch, round-robin scheduler, in-memory FS, interactive shell. **I led the team of four**: architecture, integration, bootloader, toolchain. | `C` `NASM` `QEMU` `i686-elf` |
-| **[GRAN](https://github.com/anubhav-n-mishra/GRAN)** | Statically-typed language on a real **LLVM-19 backend** — lexer, recursive-descent parser, IR generation, C runtime library. | `C++` `LLVM` `Make` |
+| **[GRAN](https://github.com/anubhav-n-mishra/GRAN)** | Experimental statically typed language with a self-hosted compiler that emits Rust. Builds native applications and supports optional WASI execution. Licensed under Apache 2.0. | `Rust` `GRAN` `Cargo` `WASI` |
 | **[Insight Engine](https://github.com/anubhav-n-mishra/Automated-ai-insight-system)** | Raw CSV/SQL → ranked insights → generated PowerPoint + 30-second AI voice briefing + QR-gated live dashboard. Polars over Pandas, DuckDB for joins. | `FastAPI` `Polars` `DuckDB` `Gemini` |
 | **[POI Inspector](https://github.com/anubhav-n-mishra/POI_INSPECTOR)** | Scores point-of-interest polygons against satellite imagery — IOU, leakage, road overlap — into a weighted 0–100 grade with PDF reports. | `FastAPI` `OpenCV` `Shapely` `Next.js` |
 
