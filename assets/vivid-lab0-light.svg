@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="148" viewBox="0 0 370 148" role="img"><title>SharpTrail — C# · .NET; open learning tool</title><style>
+@keyframes flow { from {stroke-dashoffset:80} to {stroke-dashoffset:0} }
+@keyframes drift { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-9px)} }
+@keyframes pulse {0%,100% {opacity:.34} 50%{opacity:1}}
+@keyframes scan {0%,100%{transform:translateX(0);opacity:0}10%,80%{opacity:.8}90%{transform:translateX(400px);opacity:0}}
+@keyframes tick {0%,48%{opacity:1}50%,100%{opacity:.15}}
+.flow{animation:flow 1.5s linear infinite}
+.drift{animation:drift 3.4s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.scan{animation:scan 4.8s ease-in-out infinite}
+.cursor{animation:tick 1.3s steps(1,end) infinite}
+@media (prefers-reduced-motion:reduce){.flow,.drift,.pulse,.scan,.cursor{animation:none!important}.scan{opacity:0}}
+</style><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#EFE8FF"/></linearGradient><linearGradient id="rim"><stop stop-color="#7546C8"/><stop offset="1" stop-color="#287A42"/></linearGradient></defs><rect x="1" y="1" width="368" height="146" rx="16" fill="url(#bg)" stroke="#C8D3E8" stroke-width="2"/><path d="M17 2h336" stroke="url(#rim)" stroke-width="4" stroke-linecap="round"/><g transform="translate(56 72)" fill="none" stroke="#7546C8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-25" y="-18" width="50" height="36" rx="4"/><path d="m-17-9 10 9-10 9M2 9h14"/></g><circle class="pulse" cx="56" cy="72" r="37" stroke="#7546C8" stroke-opacity=".35" fill="none" stroke-width="1.2"/><text x="104" y="46" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="12" font-weight="800" fill="#7546C8" letter-spacing="1.5">LAB 01</text><text x="101" y="86" font-family="Inter,Arial,Helvetica,sans-serif" font-size="33" font-weight="800" fill="#172039" letter-spacing="-1">SharpTrail</text><text x="104" y="111" font-family="Inter,Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#44536E" >C# · .NET</text><path d="M322 34h18v18m0-18-22 22" fill="none" stroke="#7546C8" stroke-width="2.5" stroke-linecap="round"/></svg>
