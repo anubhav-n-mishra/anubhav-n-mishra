@@ -15,11 +15,13 @@ suite. Before that I led a four-person team building an x86 operating system fro
 bootloader up, and built GRAN, a language whose self-hosted compiler emits x86-64 executables directly. I mention those two not
 because they pay the bills, but because they are why I am comfortable anywhere in a stack
 
-**Learning tools I built at Amvelt**
+**Learning tools**
 
 - **[SharpTrail](https://github.com/anubhav-n-mishra/sharpTrail)**: Learn C# and .NET with hands-on exercises and a browser playground powered by Roslyn and .NET 10. [Try it live](https://sharp.kuroex.in/#playground).
 - **[RustTrail](https://github.com/anubhav-n-mishra/rusttrail)**: Learn Rust with runnable examples, auto-checked exercises, and a multi-file workspace. Run standard-library Rust offline after saving the compiler.
 - **[GranTrail](https://gran.kuroex.in/)**: Learn GRAN through interactive lessons, hands-on exercises, projects and a browser playground using its self-hosted compiler. [Syntax documentation / GRAN by Example](https://doc-gran.kuroex.in/).
+- **[ArcH IT](https://arch.kuroex.in/)**: Explore system design hands-on with interactive architecture diagrams, load simulations, and design challenges. [Source](https://github.com/anubhav-n-mishra/ArcH_IT).
+- **[AlgoTrail](https://algo.kuroex.in/)**: Practice data structures and algorithms with coding problems, guided explanations, examples, and test cases.
 
 ---
 
