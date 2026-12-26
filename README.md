@@ -16,6 +16,10 @@ I care about code that ships, boundaries that hold, and software people can actu
 <a href="#01--selected-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-work-dark.svg"><img width="164" height="40" src="assets/nav-work-light.svg" alt="Selected work"></picture></a>&nbsp; <a href="#02--learning-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-learning-dark.svg"><img width="167" height="40" src="assets/nav-learning-light.svg" alt="Learning tools"></picture></a>&nbsp; <a href="#03--engineering-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-notes-dark.svg"><img width="191" height="40" src="assets/nav-notes-light.svg" alt="Engineering notes"></picture></a>&nbsp; <a href="#05--playground"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-play-dark.svg"><img width="142" height="40" src="assets/nav-play-light.svg" alt="Playground"></picture></a>
 </p>
 
+<p align="center">
+  <img src="assets/animated-profile.gif" width="900" alt="Anubhav Mishra’s animated field notes: from ARGON OS and GRAN to Terra and five learning tools.">
+</p>
+
 ---
 
 ## 01 / Selected work
