@@ -5,7 +5,7 @@
 <br>
 
 <p align="center">
-<a href="https://anubhav.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-portfolio-dark.svg"><img width="138" height="40" src="assets/nav-portfolio-light.svg" alt="Portfolio"></picture></a>&nbsp; <a href="https://linkedin.com/in/anubhav-mishra0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-linkedin-dark.svg"><img width="133" height="40" src="assets/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:anubhav09.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-email-dark.svg"><img width="116" height="40" src="assets/nav-email-light.svg" alt="Email"></picture></a>
+<a href="https://anubhav.kuroex.in/"><img width="138" height="40" src="assets/contact-portfolio.svg" alt="Portfolio"></a>&nbsp; <a href="https://linkedin.com/in/anubhav-mishra0"><img width="133" height="40" src="assets/contact-linkedin.svg" alt="LinkedIn"></a>&nbsp; <a href="mailto:anubhav09.work@gmail.com"><img width="126" height="40" src="assets/contact-gmail.svg" alt="Gmail"></a>
 </p>
 
 I build products end to end: from bootloaders and programming languages to multi-tenant applications and systems that run on a customer's own infrastructure. I run engineering at **Amvelt Venture Studios**, where I design and ship the ABS product suite.
@@ -42,6 +42,18 @@ Land, legal and approvals software designed for licensed, on-premises delivery. 
 <strong><a href="https://github.com/anubhav-n-mishra/ARGON_OS">ARGON OS</a></strong> · Systems engineering<br>
 Bootloader, protected mode, round-robin scheduler, in-memory file system and interactive shell. I led a four-person team across architecture, integration and toolchain work.
 </td>
+</tr>
+</table>
+
+
+### Live products
+
+<table>
+<tr>
+<td width="185" align="center" valign="middle"><a href="https://terra.amvelt.com/"><img width="115" src="assets/project-logos/terra-wordmark.png" alt="Terra"></a><br><a href="https://terra.amvelt.com/"><strong>Terra</strong></a><br><sub>Land and asset management</sub></td>
+<td width="185" align="center" valign="middle"><a href="https://hive.amvelt.com/"><img width="54" src="assets/project-logos/hive.png" alt="ABS Hive"></a><br><a href="https://hive.amvelt.com/"><strong>ABS Hive</strong></a><br><sub>Workspace · sign-in required</sub></td>
+<td width="185" align="center" valign="middle"><a href="https://yuitility.app/"><img width="54" src="assets/project-logos/yuitility.png" alt="Yuitility"></a><br><a href="https://yuitility.app/"><strong>Yuitility</strong></a><br><sub>Local browser tools</sub></td>
+<td width="185" align="center" valign="middle"><a href="https://yaps.amvelt.com/"><img width="54" src="assets/project-logos/yaps.svg" alt="Yaps"></a><br><a href="https://yaps.amvelt.com/"><strong>Yaps</strong></a><br><sub>Video meetings</sub></td>
 </tr>
 </table>
 
@@ -220,8 +232,8 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 | Project | What makes it worth a look | Stack |
 |---|---|---|
-| **[QRiftly](https://github.com/anubhav-n-mishra/Desktop-QR-Scanner)** ⭐10 | Shipped Windows app, distributed as a standalone `.exe`. Popup camera, theming, WiFi auto-connect straight from a QR. Fully offline. | `Python` `OpenCV` `pyzbar` |
-| **[XTTS Voice API](https://github.com/anubhav-n-mishra/xtts-api)** ⭐3 | Production TTS — voice cloning, 17 languages, tiered auth, rate limiting, async job queue, audio caching, usage analytics, admin dashboard. | `FastAPI` `Docker` `Coqui XTTS` |
+| **[QRiftly](https://github.com/anubhav-n-mishra/Desktop-QR-Scanner)** [![Stars](https://img.shields.io/github/stars/anubhav-n-mishra/Desktop-QR-Scanner?style=flat-square&label=stars&color=0076b2)](https://github.com/anubhav-n-mishra/Desktop-QR-Scanner/stargazers) | Shipped Windows app, distributed as a standalone `.exe`. Popup camera, theming, WiFi auto-connect straight from a QR. Fully offline. | `Python` `OpenCV` `pyzbar` |
+| **[XTTS Voice API](https://github.com/anubhav-n-mishra/xtts-api)** [![Stars](https://img.shields.io/github/stars/anubhav-n-mishra/xtts-api?style=flat-square&label=stars&color=0076b2)](https://github.com/anubhav-n-mishra/xtts-api/stargazers) | Production TTS — voice cloning, 17 languages, tiered auth, rate limiting, async job queue, audio caching, usage analytics, admin dashboard. | `FastAPI` `Docker` `Coqui XTTS` |
 | **[Insight Engine](https://github.com/anubhav-n-mishra/Automated-ai-insight-system)** | Raw CSV/SQL → ranked insights → generated PowerPoint + 30-second AI voice briefing + QR-gated live dashboard. Polars over Pandas, DuckDB for joins. | `FastAPI` `Polars` `DuckDB` `Gemini` |
 | **[POI Inspector](https://github.com/anubhav-n-mishra/POI_INSPECTOR)** | Scores point-of-interest polygons against satellite imagery — IOU, leakage, road overlap — into a weighted 0–100 grade with PDF reports. | `FastAPI` `OpenCV` `Shapely` `Next.js` |
 
@@ -340,7 +352,7 @@ A size-K min-heap can maintain the best K candidates as you scan. After adding a
 Open to remote engineering roles and select freelance projects, especially systems with real customer constraints, self-hosting requirements and data boundaries.
 
 <p align="center">
-<a href="https://anubhav.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-portfolio-dark.svg"><img width="138" height="40" src="assets/nav-portfolio-light.svg" alt="Portfolio"></picture></a>&nbsp; <a href="https://linkedin.com/in/anubhav-mishra0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-linkedin-dark.svg"><img width="133" height="40" src="assets/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:anubhav09.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-email-dark.svg"><img width="116" height="40" src="assets/nav-email-light.svg" alt="Email"></picture></a>
+<a href="https://anubhav.kuroex.in/"><img width="138" height="40" src="assets/contact-portfolio.svg" alt="Portfolio"></a>&nbsp; <a href="https://linkedin.com/in/anubhav-mishra0"><img width="133" height="40" src="assets/contact-linkedin.svg" alt="LinkedIn"></a>&nbsp; <a href="mailto:anubhav09.work@gmail.com"><img width="126" height="40" src="assets/contact-gmail.svg" alt="Gmail"></a>
 </p>
 
 <sub>India · IST (UTC+5:30)</sub>
