@@ -236,20 +236,20 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 <table>
 <tr>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/typescript.svg" alt="TypeScript"><br><sub>TypeScript</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/nextjs.svg" alt="Next.js"><br><sub>Next.js</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/postgresql.svg" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/react.svg" alt="React"><br><sub>React</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/nodejs.svg" alt="Node.js"><br><sub>Node.js</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/python.svg" alt="Python"><br><sub>Python</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/typescript.svg" alt="TypeScript"><br><sub>TypeScript</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/nextjs.svg" alt="Next.js"><br><sub>Next.js</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/postgresql.svg" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/react.svg" alt="React"><br><sub>React</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/nodejs.svg" alt="Node.js"><br><sub>Node.js</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/python.svg" alt="Python"><br><sub>Python</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/fastapi.svg" alt="FastAPI"><br><sub>FastAPI</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/docker.svg" alt="Docker"><br><sub>Docker</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/supabase.svg" alt="Supabase"><br><sub>Supabase</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/c.svg" alt="C"><br><sub>C</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/git.svg" alt="Git"><br><sub>Git</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/ui-database.svg" alt="SQL + RLS"><br><sub>SQL + RLS</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/fastapi.svg" alt="FastAPI"><br><sub>FastAPI</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/docker.svg" alt="Docker"><br><sub>Docker</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/supabase.svg" alt="Supabase"><br><sub>Supabase</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/c.svg" alt="C"><br><sub>C</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/git.svg" alt="Git"><br><sub>Git</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/ui-database.svg" alt="SQL + RLS"><br><sub>SQL + RLS</sub></td>
 </tr>
 </table>
 
@@ -257,28 +257,28 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 <table>
 <tr>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/prisma.svg" alt="Prisma"><br><sub>Prisma</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/pnpm.svg" alt="pnpm"><br><sub>pnpm</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/vitest.svg" alt="Vitest"><br><sub>Vitest</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/cplusplus.svg" alt="C++"><br><sub>C++</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/llvm.svg" alt="LLVM"><br><sub>LLVM</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/nasm.svg" alt="NASM"><br><sub>NASM</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/prisma.svg" alt="Prisma"><br><sub>Prisma</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/pnpm.svg" alt="pnpm"><br><sub>pnpm</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/vitest.svg" alt="Vitest"><br><sub>Vitest</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/cplusplus.svg" alt="C++"><br><sub>C++</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/llvm.svg" alt="LLVM"><br><sub>LLVM</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/nasm.svg" alt="NASM"><br><sub>NASM</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/electron.svg" alt="Electron"><br><sub>Electron</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/wasm.svg" alt="WebAssembly"><br><sub>WebAssembly</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/tailwindcss.svg" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/minio.svg" alt="MinIO"><br><sub>MinIO</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/amazonwebservices.svg" alt="Amazon S3"><br><sub>Amazon S3</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/opencv.svg" alt="OpenCV"><br><sub>OpenCV</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/electron.svg" alt="Electron"><br><sub>Electron</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/wasm.svg" alt="WebAssembly"><br><sub>WebAssembly</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/tailwindcss.svg" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/minio.svg" alt="MinIO"><br><sub>MinIO</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/amazonwebservices.svg" alt="Amazon S3"><br><sub>Amazon S3</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/opencv.svg" alt="OpenCV"><br><sub>OpenCV</sub></td>
 </tr>
 <tr>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/polars.svg" alt="Polars"><br><sub>Polars</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/duckdb.svg" alt="DuckDB"><br><sub>DuckDB</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/webauthn.svg" alt="WebAuthn"><br><sub>WebAuthn</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/ui-radio.svg" alt="Web Push"><br><sub>Web Push</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/webrtc.svg" alt="WebRTC"><br><sub>WebRTC</sub></td>
-<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/ui-users.svg" alt="PeerJS"><br><sub>PeerJS</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/polars.svg" alt="Polars"><br><sub>Polars</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/duckdb.svg" alt="DuckDB"><br><sub>DuckDB</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/webauthn.svg" alt="WebAuthn"><br><sub>WebAuthn</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/ui-radio.svg" alt="Web Push"><br><sub>Web Push</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/webrtc.svg" alt="WebRTC"><br><sub>WebRTC</sub></td>
+<td align="center" valign="middle" width="125"><img width="42" height="42" src="assets/tech-icons/ui-users.svg" alt="PeerJS"><br><sub>PeerJS</sub></td>
 </tr>
 </table>
 
@@ -286,10 +286,10 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 <table>
 <tr>
-<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/ui-network.svg" alt="Distributed systems"><br><sub>Distributed systems</sub></td>
-<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/ui-activity.svg" alt="Observability & tracing"><br><sub>Observability &amp; tracing</sub></td>
-<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/ui-credit-card.svg" alt="Payments at scale"><br><sub>Payments at scale</sub></td>
-<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/kubernetes.svg" alt="Kubernetes"><br><sub>Kubernetes</sub></td>
+<td align="center" valign="middle" width="188"><img width="42" height="42" src="assets/tech-icons/ui-network.svg" alt="Distributed systems"><br><sub>Distributed systems</sub></td>
+<td align="center" valign="middle" width="188"><img width="42" height="42" src="assets/tech-icons/ui-activity.svg" alt="Observability & tracing"><br><sub>Observability &amp; tracing</sub></td>
+<td align="center" valign="middle" width="188"><img width="42" height="42" src="assets/tech-icons/ui-credit-card.svg" alt="Payments at scale"><br><sub>Payments at scale</sub></td>
+<td align="center" valign="middle" width="188"><img width="42" height="42" src="assets/tech-icons/kubernetes.svg" alt="Kubernetes"><br><sub>Kubernetes</sub></td>
 </tr>
 </table>
 
