@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 54">
+<g fill="none" stroke="#e95623" stroke-linecap="round" stroke-width="4">
+<path d="M19 30Q7 30 8 18M47 30q12 1 11-12M22 33Q8 32 6 40M44 33q14-1 16 7M22 37q-10 0-9 10M44 37q10 0 9 10M28 39l-6 10M38 39l6 10"/></g>
+<g fill="#f25c24"><path id="claw" d="M9 23C-2 23-2 10 7 4l3 9 8-6c4 10-2 16-9 16"/><use href="#claw" transform="translate(66 0) scale(-1 1)"/>
+<rect x="14" y="16" width="38" height="27" rx="13.5"/></g>
+<g fill="#211c19"><ellipse cx="25" cy="26" rx="2.6" ry="4"/><ellipse cx="41" cy="26" rx="2.6" ry="4"/><path d="M29 32q4 3 8 0c0 7-8 7-8 0"/></g></svg>

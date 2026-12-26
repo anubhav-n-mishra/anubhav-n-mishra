@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/vivid-hero-dark.svg">
-  <img src="assets/vivid-hero-light.svg" width="100%" alt="Anubhav Mishra. From bare metal to human problems. Product engineer in India.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand-header-dark.svg">
+  <img src="assets/brand-header-light.svg" width="100%" alt="Anubhav Mishra — product engineer from bare metal to human problems.">
 </picture>
 <br>
 
@@ -14,51 +14,67 @@ I build products end to end: from bootloaders and programming languages to multi
 
 I care about code that ships, boundaries that hold, and software people can actually use.
 
-<p align="center"><a href="#01--selected-work">⚡ Explore builds</a> &nbsp; · &nbsp; <a href="#02--learning-tools">🎮 Visit the lab</a> &nbsp; · &nbsp; <a href="#03--engineering-notes">🧩 Read the notes</a> &nbsp; · &nbsp; <a href="#05--playground">🐍 Playground</a></p>
+<p align="center"><a href="#01--selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#02--learning-tools">Learning tools</a> &nbsp; · &nbsp; <a href="#03--engineering-notes">Engineering notes</a> &nbsp; · &nbsp; <a href="#05--playground">Playground</a></p>
 
 ---
 
 ## 01 / Selected work
 
-<a href="https://github.com/anubhav-n-mishra/GRAN">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/vivid-gran-dark.svg">
-  <img src="assets/vivid-gran-light.svg" width="100%" alt="GRAN: a self-hosted programming language that emits native x86-64 executables directly. 1.0 testing prerelease.">
-</picture>
-</a>
-
-**GRAN** is an experimental statically typed programming language with a compiler written in GRAN itself. Its testing prerelease includes a native Linux x64 compiler and a portable Node.js CLI for Windows, macOS and Linux.
-
-[Source](https://github.com/anubhav-n-mishra/GRAN) · [Testing release](https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing) · [Learn GRAN](https://gran.kuroex.in/) · [Syntax documentation](https://doc-gran.kuroex.in/)
-
-<p align="center">
-<a href="https://terra.amvelt.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-terra-dark.svg"><img src="assets/vivid-terra-light.svg" width="49%" alt="Terra: on-prem land and asset management"></picture></a>
-<a href="https://github.com/anubhav-n-mishra/ARGON_OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-argon-dark.svg"><img src="assets/vivid-argon-light.svg" width="49%" alt="ARGON OS: x86 operating system, bootloader to shell"></picture></a>
-</p>
-
-- **[Terra](https://terra.amvelt.com/)** — Land, legal and approvals platform for renewable-energy developers, designed for licensed on-premises delivery; Next.js, PostgreSQL, Supabase, Docker and database-enforced authorization.
-- **[ARGON OS](https://github.com/anubhav-n-mishra/ARGON_OS)** — x86 OS from scratch: bootloader, protected mode, a round-robin scheduler, in-memory file system and shell. I led our four-person team across architecture, integration and toolchain work.
-
+<table>
+<tr>
+<td width="25%" align="center" valign="middle"><a href="https://github.com/anubhav-n-mishra/GRAN"><img src="assets/project-logos/gran-wordmark.png" alt="Official GRAN wordmark" width="178"></a></td>
+<td width="75%" valign="middle">
+<strong><a href="https://github.com/anubhav-n-mishra/GRAN">GRAN</a></strong> · Compiler and language<br>
+Experimental statically typed language with a compiler written in GRAN itself. Direct x86-64 executable generation; native Linux x64 compiler and portable Node.js CLI for Windows, macOS and Linux.<br><br>
+<a href="https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing">Testing release</a> · <a href="https://gran.kuroex.in/">Learn GRAN</a> · <a href="https://doc-gran.kuroex.in/">Syntax documentation</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://terra.amvelt.com/"><img src="assets/project-logos/terra-wordmark.png" alt="Official Terra wordmark" width="164"></a></td>
+<td valign="middle">
+<strong><a href="https://terra.amvelt.com/">Terra</a></strong> · Enterprise product<br>
+Land, legal and approvals software designed for licensed, on-premises delivery. Next.js, PostgreSQL, Supabase, Docker and database-enforced authorization.
+</td>
+</tr>
+<tr>
+<td align="center" valign="middle"><a href="https://github.com/anubhav-n-mishra/ARGON_OS"><strong><code>ARGON OS</code></strong></a><br><sub>x86 / 32-bit</sub></td>
+<td valign="middle">
+<strong><a href="https://github.com/anubhav-n-mishra/ARGON_OS">ARGON OS</a></strong> · Systems engineering<br>
+Bootloader, protected mode, round-robin scheduler, in-memory file system and interactive shell. I led a four-person team across architecture, integration and toolchain work.
+</td>
+</tr>
+</table>
 ---
 
 ## 02 / Learning tools
 
-<p align="center">
-<a href="https://sharp.kuroex.in/#playground"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-lab0-dark.svg"><img src="assets/vivid-lab0-light.svg" width="32%" alt="Open SharpTrail"></picture></a>
-<a href="https://rust.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-lab1-dark.svg"><img src="assets/vivid-lab1-light.svg" width="32%" alt="Open RustTrail"></picture></a>
-<a href="https://gran.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-lab2-dark.svg"><img src="assets/vivid-lab2-light.svg" width="32%" alt="Open GranTrail"></picture></a>
-</p>
-<p align="center">
-<a href="https://arch.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-lab3-dark.svg"><img src="assets/vivid-lab3-light.svg" width="48%" alt="Open ArcH IT"></picture></a>
-<a href="https://algo.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vivid-lab4-dark.svg"><img src="assets/vivid-lab4-light.svg" width="48%" alt="Open AlgoTrail"></picture></a>
-</p>
-
-- **[SharpTrail](https://github.com/anubhav-n-mishra/sharpTrail)**: Learn C# and .NET with hands-on exercises and a browser playground powered by Roslyn and .NET 10. [Try it live](https://sharp.kuroex.in/#playground).
-- **[RustTrail](https://github.com/anubhav-n-mishra/rusttrail)**: Learn Rust with runnable examples, auto-checked exercises, and a multi-file workspace. Run standard-library Rust offline after saving the compiler. [Try it live](https://rust.kuroex.in/).
-- **[GranTrail](https://gran.kuroex.in/)**: Learn GRAN through interactive lessons, hands-on exercises, projects and a browser playground using its self-hosted compiler. [Syntax documentation / GRAN by Example](https://doc-gran.kuroex.in/).
-- **[ArcH IT](https://arch.kuroex.in/)**: Explore system design hands-on with interactive architecture diagrams, load simulations, and design challenges. [Source](https://github.com/anubhav-n-mishra/ArcH_IT).
-- **[AlgoTrail](https://algo.kuroex.in/)**: Practice data structures and algorithms with coding problems, guided explanations, examples, and test cases.
-
+<table>
+<tr>
+<td width="10%" align="center" valign="middle"><a href="https://sharp.kuroex.in/#playground"><img src="assets/project-logos/sharp.svg" alt="Official SharpTrail mark" width="52"></a></td>
+<td width="67%" valign="middle"><strong><a href="https://sharp.kuroex.in/#playground">SharpTrail</a></strong> · <sub>C# / .NET</sub><br>Hands-on lessons and a browser playground powered by Roslyn and .NET 10.</td>
+<td width="23%" valign="middle" align="left"><a href="https://sharp.kuroex.in/#playground">Open ↗</a><br><a href="https://github.com/anubhav-n-mishra/sharpTrail">Source</a></td>
+</tr>
+<tr>
+<td width="10%" align="center" valign="middle"><a href="https://rust.kuroex.in/"><img src="assets/project-logos/rust.svg" alt="Official RustTrail mark" width="52"></a></td>
+<td width="67%" valign="middle"><strong><a href="https://rust.kuroex.in/">RustTrail</a></strong> · <sub>Rust</sub><br>Runnable examples, auto-checked exercises and a multi-file workspace; standard-library Rust can run offline.</td>
+<td width="23%" valign="middle" align="left"><a href="https://rust.kuroex.in/">Open ↗</a><br><a href="https://github.com/anubhav-n-mishra/rusttrail">Source</a></td>
+</tr>
+<tr>
+<td width="10%" align="center" valign="middle"><a href="https://gran.kuroex.in/"><img src="assets/project-logos/grantrail.png" alt="Official GranTrail mark" width="52"></a></td>
+<td width="67%" valign="middle"><strong><a href="https://gran.kuroex.in/">GranTrail</a></strong> · <sub>GRAN</sub><br>Interactive lessons, exercises, projects and a browser playground using the self-hosted compiler.</td>
+<td width="23%" valign="middle" align="left"><a href="https://gran.kuroex.in/">Open ↗</a><br><a href="https://doc-gran.kuroex.in/">Syntax guide</a></td>
+</tr>
+<tr>
+<td width="10%" align="center" valign="middle"><a href="https://arch.kuroex.in/"><img src="assets/project-logos/arch.svg" alt="Official ArcH IT mark" width="52"></a></td>
+<td width="67%" valign="middle"><strong><a href="https://arch.kuroex.in/">ArcH IT</a></strong> · <sub>System design</sub><br>Architecture diagrams, load simulations and design challenges.</td>
+<td width="23%" valign="middle" align="left"><a href="https://arch.kuroex.in/">Open ↗</a><br><a href="https://github.com/anubhav-n-mishra/ArcH_IT">Source</a></td>
+</tr>
+<tr>
+<td width="10%" align="center" valign="middle"><a href="https://algo.kuroex.in/"><img src="assets/project-logos/algo.svg" alt="Official AlgoTrail mark" width="52"></a></td>
+<td width="67%" valign="middle"><strong><a href="https://algo.kuroex.in/">AlgoTrail</a></strong> · <sub>Algorithms</sub><br>Coding problems, guided explanations, examples and test cases.</td>
+<td width="23%" valign="middle" align="left"><a href="https://algo.kuroex.in/">Open ↗</a></td>
+</tr>
+</table>
 ---
 
 ## 03 / Engineering notes
@@ -260,10 +276,10 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 ## 05 / Playground
 
-**Pick a systems challenge.** Try to answer before expanding it.
+**Try one of these engineering questions.** Expand it to reveal the reasoning.
 
 <details>
-<summary>⚡ Compiler challenge — a compiler written in its own language sounds circular. How does it work?</summary>
+<summary>Compiler challenge — a compiler written in its own language sounds circular. How does it work?</summary>
 
 You start with a trusted seed compiler, build the next compiler generation with it, and then use that generated compiler to rebuild the same source. Comparing the resulting versions and running behavior tests gives evidence for self-hosting. That is different from claiming every development tool or runtime dependency has disappeared.
 
@@ -272,7 +288,7 @@ You start with a trusted seed compiler, build the next compiler generation with 
 </details>
 
 <details>
-<summary>🧩 Database challenge — a tenant ID arrives in an HTTP header. Should you trust it?</summary>
+<summary>Database challenge — a tenant ID arrives in an HTTP header. Should you trust it?</summary>
 
 Not by itself. Resolve the authenticated tenant independently, then enforce that identity at the database layer as well. A UI check cannot prevent a malicious direct API request.
 
@@ -281,7 +297,7 @@ Not by itself. Resolve the authenticated tenant independently, then enforce that
 </details>
 
 <details>
-<summary>🎮 Algorithm challenge — can you find the top K items without sorting every element?</summary>
+<summary>Algorithm challenge — can you find the top K items without sorting every element?</summary>
 
 A size-K min-heap can maintain the best K candidates as you scan. After adding a candidate, remove the smallest when the heap exceeds K. This takes O(n log k) time and O(k) space when the scored items are streamed.
 
