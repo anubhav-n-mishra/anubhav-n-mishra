@@ -19,6 +19,7 @@ because they pay the bills, but because they are why I am comfortable anywhere i
 
 - **[SharpTrail](https://github.com/anubhav-n-mishra/sharpTrail)**: Learn C# and .NET with hands-on exercises and a browser playground powered by Roslyn and .NET 10. [Try it live](https://sharp.kuroex.in/#playground).
 - **[RustTrail](https://github.com/anubhav-n-mishra/rusttrail)**: Learn Rust with runnable examples, auto-checked exercises, and a multi-file workspace. Run standard-library Rust offline after saving the compiler.
+- **[GranTrail](https://gran.kuroex.in/)**: Learn GRAN through interactive lessons, hands-on exercises, projects and a browser playground using its self-hosted compiler. [Syntax documentation / GRAN by Example](https://doc-gran.kuroex.in/).
 
 ---
 
@@ -185,7 +186,7 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 | **[QRiftly](https://github.com/anubhav-n-mishra/Desktop-QR-Scanner)** ⭐10 | Shipped Windows app, distributed as a standalone `.exe`. Popup camera, theming, WiFi auto-connect straight from a QR. Fully offline. | `Python` `OpenCV` `pyzbar` |
 | **[XTTS Voice API](https://github.com/anubhav-n-mishra/xtts-api)** ⭐3 | Production TTS — voice cloning, 17 languages, tiered auth, rate limiting, async job queue, audio caching, usage analytics, admin dashboard. | `FastAPI` `Docker` `Coqui XTTS` |
 | **[ARGON OS](https://github.com/anubhav-n-mishra/AGRAN_OS)** | x86 OS from scratch — bootloader, protected-mode switch, round-robin scheduler, in-memory FS, interactive shell. **I led the team of four**: architecture, integration, bootloader, toolchain. | `C` `NASM` `QEMU` `i686-elf` |
-| **[GRAN](https://github.com/anubhav-n-mishra/GRAN)** | Experimental statically typed language with a compiler written in GRAN that emits x86-64 executables directly. The [1.0 testing prerelease](https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing) ships a native Linux x64 build and a portable Node.js CLI for Windows, macOS and Linux. Licensed under Apache 2.0. | `GRAN` `x86-64` `Node.js` |
+| **[GRAN](https://github.com/anubhav-n-mishra/GRAN)** | Experimental statically typed language with a compiler written in GRAN that emits x86-64 executables directly. The [1.0 testing prerelease](https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing) ships a native Linux x64 build and a portable Node.js CLI for Windows, macOS and Linux. Licensed under Apache 2.0. [Learn GRAN](https://gran.kuroex.in/) · [Syntax documentation](https://doc-gran.kuroex.in/). | `GRAN` `x86-64` `Node.js` |
 | **[Insight Engine](https://github.com/anubhav-n-mishra/Automated-ai-insight-system)** | Raw CSV/SQL → ranked insights → generated PowerPoint + 30-second AI voice briefing + QR-gated live dashboard. Polars over Pandas, DuckDB for joins. | `FastAPI` `Polars` `DuckDB` `Gemini` |
 | **[POI Inspector](https://github.com/anubhav-n-mishra/POI_INSPECTOR)** | Scores point-of-interest polygons against satellite imagery — IOU, leakage, road overlap — into a weighted 0–100 grade with PDF reports. | `FastAPI` `OpenCV` `Shapely` `Next.js` |
 
