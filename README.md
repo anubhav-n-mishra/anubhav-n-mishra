@@ -1,68 +1,64 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Anubhav Mishra — Product Engineer. x86 kernels to self-hosted compilers to multi-tenant SaaS in production. Dehradun, India. Open to work." src="assets/hero-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/field-hero-dark.svg">
+  <img src="assets/field-hero-light.svg" width="100%" alt="Anubhav Mishra. From bare metal to human problems. Product engineer in India.">
 </picture>
+<br>
+
+<p align="center">
+  <a href="https://anubhav.kuroex.in/">Portfolio ↗</a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/anubhav-mishra0">LinkedIn ↗</a> &nbsp; · &nbsp;
+  <a href="mailto:anubhav09.work@gmail.com">Email ↗</a>
+</p>
+
+I build products end to end: from bootloaders and programming languages to multi-tenant applications and systems that run on a customer's own infrastructure. I run engineering at **Amvelt Venture Studios**, where I design and ship the ABS product suite.
+
+I care about code that ships, boundaries that hold, and software people can actually use.
+
+---
+
+## 01 / Selected work
+
+<a href="https://github.com/anubhav-n-mishra/GRAN">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/field-gran-dark.svg">
+  <img src="assets/field-gran-light.svg" width="100%" alt="GRAN: a self-hosted programming language that emits native x86-64 executables directly. 1.0 testing prerelease.">
+</picture>
+</a>
+
+**GRAN** is an experimental statically typed programming language with a compiler written in GRAN itself. Its testing prerelease includes a native Linux x64 compiler and a portable Node.js CLI for Windows, macOS and Linux.
+
+[Source](https://github.com/anubhav-n-mishra/GRAN) · [Testing release](https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing) · [Learn GRAN](https://gran.kuroex.in/) · [Syntax documentation](https://doc-gran.kuroex.in/)
+
+<p align="center">
+<a href="https://terra.amvelt.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-terra-dark.svg"><img src="assets/field-terra-light.svg" width="49%" alt="Terra: on-prem land and asset management"></picture></a>
+<a href="https://github.com/anubhav-n-mishra/AGRAN_OS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/field-argon-dark.svg"><img src="assets/field-argon-light.svg" width="49%" alt="ARGON OS: x86 operating system, bootloader to shell"></picture></a>
+</p>
+
+- **[Terra](https://terra.amvelt.com/)** — Land, legal and approvals platform for renewable-energy developers, designed for licensed on-premises delivery; Next.js, PostgreSQL, Supabase, Docker and database-enforced authorization.
+- **[ARGON OS](https://github.com/anubhav-n-mishra/AGRAN_OS)** — x86 OS from scratch: bootloader, protected mode, a round-robin scheduler, in-memory file system and shell. I led our four-person team across architecture, integration and toolchain work.
+
+---
+
+## 02 / Learning tools
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
-  <img alt="At a glance: 5 products live in production, 164 RLS policies in Terra, 160+ client-side tools in Yuitility, 326 tracked features in Pathshala, 126 repositories, 6 stack layers from bootloader to SaaS." src="assets/impact-light.svg"> </picture>
-
-I build products end to end. Some of them run on customers' own servers behind a licence
-check, some run in a browser tab, and one of them boots off a floppy image in QEMU.
-
-I run engineering at **Amvelt Venture Studios**, where I design and ship the ABS product
-suite. Before that I led a four-person team building an x86 operating system from the
-bootloader up, and built GRAN, a language whose self-hosted compiler emits x86-64 executables directly. I mention those two not
-because they pay the bills, but because they are why I am comfortable anywhere in a stack
-
-**Learning tools**
+  <source media="(prefers-color-scheme: dark)" srcset="assets/field-lab-dark.svg">
+  <img src="assets/field-lab-light.svg" width="100%" alt="Five learning tools: SharpTrail, RustTrail, GranTrail, ArcH IT and AlgoTrail.">
+</picture>
 
 - **[SharpTrail](https://github.com/anubhav-n-mishra/sharpTrail)**: Learn C# and .NET with hands-on exercises and a browser playground powered by Roslyn and .NET 10. [Try it live](https://sharp.kuroex.in/#playground).
-- **[RustTrail](https://github.com/anubhav-n-mishra/rusttrail)**: Learn Rust with runnable examples, auto-checked exercises, and a multi-file workspace. Run standard-library Rust offline after saving the compiler.
+- **[RustTrail](https://github.com/anubhav-n-mishra/rusttrail)**: Learn Rust with runnable examples, auto-checked exercises, and a multi-file workspace. Run standard-library Rust offline after saving the compiler. [Try it live](https://rust.kuroex.in/).
 - **[GranTrail](https://gran.kuroex.in/)**: Learn GRAN through interactive lessons, hands-on exercises, projects and a browser playground using its self-hosted compiler. [Syntax documentation / GRAN by Example](https://doc-gran.kuroex.in/).
 - **[ArcH IT](https://arch.kuroex.in/)**: Explore system design hands-on with interactive architecture diagrams, load simulations, and design challenges. [Source](https://github.com/anubhav-n-mishra/ArcH_IT).
 - **[AlgoTrail](https://algo.kuroex.in/)**: Practice data structures and algorithms with coding problems, guided explanations, examples, and test cases.
 
 ---
 
-## Live, in production
+## 03 / Engineering notes
 
-Things you can go and look at right now — not demos, not screenshots.
-
-| | What it is | Where |
-|---|---|---|
-| **Terra** | Land, legal and approvals platform for renewable-energy developers. Ships as licensed Docker images onto the customer's own infrastructure. | [terra.amvelt.com](https://terra.amvelt.com) |
-| **Seva Sankul** | Public platform and admin portal delivered under subcontract to **GTO Sky for the Rajasthan Police**. | [sevasankul.org](https://sevasankul.org) |
-| **ABS Hive** | Amvelt's internal workspace — projects, tasks, internal `@amvelt.com` mail, live chat, full audit trail. Installable PWA that keeps working with no network. | [hive.amvelt.com](https://hive.amvelt.com) *(login required)* |
-| **Yaps** | Peer-to-peer video conferencing with no media server — full-mesh WebRTC, lobby, in-call chat, screen share, reactions. Installable PWA. | [yaps.amvelt.com](https://yaps.amvelt.com) |
-| **Yuitility** | 79 client-side tools — PDF suite, image processing, local-ML background removal. Nothing ever leaves your browser. | [yuitility.app](https://yuitility.app) |
-| **Phexara / Nebula** | Chromium desktop browser. Workspaces instead of tabs, Ctrl+K command bar, built-in AI console. Windows installer + Linux AppImage. | [phexara.mishraanubhav.me](https://phexara.mishraanubhav.me) |
-
-<sub>Live status, checked by Shields on every page load:</sub>
-
-[![yuitility.app](https://img.shields.io/website?url=https%3A%2F%2Fyuitility.app&label=yuitility.app&up_message=live&up_color=2EA043&down_message=down&style=flat-square)](https://yuitility.app)
-[![sevasankul.org](https://img.shields.io/website?url=https%3A%2F%2Fsevasankul.org&label=sevasankul.org&up_message=live&up_color=2EA043&down_message=down&style=flat-square)](https://sevasankul.org)
-[![phexara](https://img.shields.io/website?url=https%3A%2F%2Fphexara.mishraanubhav.me&label=phexara&up_message=live&up_color=2EA043&down_message=down&style=flat-square)](https://phexara.mishraanubhav.me)
-[![yaps.amvelt.com](https://img.shields.io/website?url=https%3A%2F%2Fyaps.amvelt.com&label=yaps.amvelt.com&up_message=live&up_color=2EA043&down_message=down&style=flat-square)](https://yaps.amvelt.com)
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/layers-dark.svg">
-  <img alt="Where I actually work: from hardware and boot, through compilers, native desktop, services and APIs, data and authorization, up to multi-tenant product." src="assets/layers-light.svg">
-</picture>
-
-> [!NOTE]
-> That diagram is the whole point. Most people who write Next.js have never written a
-> bootloader, and most people who write bootloaders have never shipped a multi-tenant SaaS
-> to a paying customer. I have done both, and the middle is where the interesting problems live.
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/suite-dark.svg">
-  <img alt="Amvelt Business Suite: a central ABS control plane connected to Terra, Hive and Pathshala, plus independent products Yuitility, Phexara, Kuroex and QRiftly." src="assets/suite-light.svg">
-</picture>
+| Ship offline | Enforce access | Prove it with tests |
+| :--- | :--- | :--- |
+| Design for unreliable connectivity, local execution and customer-controlled deployment. | Treat identity, database authorization and entitlement checks as separate boundaries. | Verify real behavior with integration tests, not just a successful build. |
 
 <details>
 <summary><b>Terra</b> — on-prem enterprise delivery, and why it is hard</summary>
@@ -164,7 +160,7 @@ ERPNext is the ERP a school runs. Pathshala is the platform that runs hundreds o
 </details>
 
 <details>
-<summary><b>Yuitility</b> — 79 tools, zero servers, and an SEO gate in CI</summary>
+<summary><b>Yuitility</b> — client-side utilities and an SEO gate in CI</summary>
 
 <br>
 
@@ -172,8 +168,7 @@ A client-side utility suite: PDF merge/split/compress/watermark, image conversio
 compression, local-ML background removal via WebAssembly, fake-data generation, financial
 calculators. Everything runs in the browser — no upload, no round trip, no privacy question.
 
-The part I am actually proud of is the discipline around it. 49 further tools are declared but
-unbuilt, and those routes serve an honest "not built yet" page marked `noindex`, so the site
+The part I am actually proud of is the discipline around it. Further planned tools are distinguished from shipped tools, and those routes serve an honest "not built yet" page marked `noindex`, so the site
 never competes in search for something it cannot do. `npm run seo:audit` runs as `prebuild` and
 **adding a tool id without a matching component fails the build.**
 
@@ -181,24 +176,36 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 ---
 
-## Selected engineering
+## 04 / Product and project archive
+
+| Project | What it does | Link |
+| :--- | :--- | :--- |
+| **Terra** | Land, legal and approvals on customer infrastructure | [Product](https://terra.amvelt.com/) |
+| **Seva Sankul** | Public and admin portals delivered through GTO Sky for Rajasthan Police housing | [Visit](https://sevasankul.org/) |
+| **ABS Hive** | Internal workspace, projects, tasks, email, live chat and offline PWA | [Visit (login required)](https://hive.amvelt.com/) |
+| **Yaps** | Full-mesh WebRTC video conferencing with a relay fallback | [Visit](https://yaps.amvelt.com/) |
+| **ABS Pathshala** | Multi-tenant school ERP under development | Technical notes above |
+| **Yuitility** | Browser-local PDF, image processing and privacy-focused utilities | [Visit](https://yuitility.app/) |
+| **Phexara / Nebula** | Chromium browser project with workspaces, command bar and AI console | [Project](https://phexara.mishraanubhav.me/) |
+
+<details>
+<summary><b>More selected engineering</b> — desktop, voice, applied AI and geospatial</summary>
+
+<br>
 
 | Project | What makes it worth a look | Stack |
 |---|---|---|
 | **[QRiftly](https://github.com/anubhav-n-mishra/Desktop-QR-Scanner)** ⭐10 | Shipped Windows app, distributed as a standalone `.exe`. Popup camera, theming, WiFi auto-connect straight from a QR. Fully offline. | `Python` `OpenCV` `pyzbar` |
 | **[XTTS Voice API](https://github.com/anubhav-n-mishra/xtts-api)** ⭐3 | Production TTS — voice cloning, 17 languages, tiered auth, rate limiting, async job queue, audio caching, usage analytics, admin dashboard. | `FastAPI` `Docker` `Coqui XTTS` |
-| **[ARGON OS](https://github.com/anubhav-n-mishra/AGRAN_OS)** | x86 OS from scratch — bootloader, protected-mode switch, round-robin scheduler, in-memory FS, interactive shell. **I led the team of four**: architecture, integration, bootloader, toolchain. | `C` `NASM` `QEMU` `i686-elf` |
-| **[GRAN](https://github.com/anubhav-n-mishra/GRAN)** | Experimental statically typed language with a compiler written in GRAN that emits x86-64 executables directly. The [1.0 testing prerelease](https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing) ships a native Linux x64 build and a portable Node.js CLI for Windows, macOS and Linux. Licensed under Apache 2.0. [Learn GRAN](https://gran.kuroex.in/) · [Syntax documentation](https://doc-gran.kuroex.in/). | `GRAN` `x86-64` `Node.js` |
 | **[Insight Engine](https://github.com/anubhav-n-mishra/Automated-ai-insight-system)** | Raw CSV/SQL → ranked insights → generated PowerPoint + 30-second AI voice briefing + QR-gated live dashboard. Polars over Pandas, DuckDB for joins. | `FastAPI` `Polars` `DuckDB` `Gemini` |
 | **[POI Inspector](https://github.com/anubhav-n-mishra/POI_INSPECTOR)** | Scores point-of-interest polygons against satellite imagery — IOU, leakage, road overlap — into a weighted 0–100 grade with PDF reports. | `FastAPI` `OpenCV` `Shapely` `Next.js` |
 
----
+</details>
 
-## Tools, sorted honestly
+<details>
+<summary><b>Tools, sorted honestly</b></summary>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,postgres,supabase,prisma,python,fastapi,docker,c,cpp,electron,tailwind,linux,git&theme=dark" alt="TypeScript, Next.js, React, Node.js, PostgreSQL, Supabase, Prisma, Python, FastAPI, Docker, C, C++, Electron, Tailwind, Linux, Git">
-</p>
+<br>
 
 <table>
 <tr>
@@ -240,51 +247,14 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 </tr>
 </table>
 
----
-
-## What I'm on right now
-
-- Driving **Terra** through its production go-lives, and the on-prem delivery pipeline around it
-- Building out **ABS Pathshala** — admissions, payments and background jobs are next
-- Growing **Yuitility** past 79 tools, with the SEO gate holding the line
-- Taking **select freelance work** — SaaS products, Postgres-heavy backends, on-prem delivery
+</details>
 
 ---
 
-## Activity
+## 05 / Elsewhere
 
-<p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=anubhav-n-mishra&hide_border=true&background=00000000&stroke=30363D&ring=A3E635&fire=A3E635&currStreakLabel=A3E635&sideLabels=8B949E&dates=8B949E&sideNums=E6EDF3&currStreakNum=E6EDF3" alt="Commit streak">
-</p>
+Open to remote engineering roles and select freelance projects, especially systems with real customer constraints, self-hosting requirements and data boundaries.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anubhav-n-mishra/anubhav-n-mishra/output/snake-dark.svg">
-    <img width="98%" src="https://raw.githubusercontent.com/anubhav-n-mishra/anubhav-n-mishra/output/snake.svg" alt="Contribution graph being eaten by a snake">
-  </picture>
-</p>
+[Portfolio](https://anubhav.kuroex.in/) · [LinkedIn](https://linkedin.com/in/anubhav-mishra0) · [Email](mailto:anubhav09.work@gmail.com)
 
----
-
-<div align="center">
-
-### Let's talk
-
-Open to **remote engineering roles** and **freelance projects**.
-
-If the words *multi-tenant*, *row-level security*, or *"we need to self-host this for a client"*
-are anywhere in your next six months — that is my favourite kind of problem.
-
-<br>
-
-[![Email](https://img.shields.io/badge/anubhav09.work@gmail.com-C5221F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anubhav09.work@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anubhav-mishra0)
-[![Website](https://img.shields.io/badge/mishraanubhav.me-0C0C0B?style=for-the-badge&logo=firefox&logoColor=D9F99D)](https://mishraanubhav.me)
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=anubhav-n-mishra&label=profile%20views&color=4D7C0F&style=flat-square" alt="Profile views">
-
-<sub>Dehradun, India · IST (UTC+5:30) · comfortable overlapping EU and US-East hours · usually reply within a day</sub>
-
-</div>
+<sub>India · IST (UTC+5:30)</sub>
