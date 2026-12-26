@@ -5,16 +5,16 @@
 <br>
 
 <p align="center">
-  <a href="https://anubhav.kuroex.in/">Portfolio ↗</a> &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/anubhav-mishra0">LinkedIn ↗</a> &nbsp; · &nbsp;
-  <a href="mailto:anubhav09.work@gmail.com">Email ↗</a>
+<a href="https://anubhav.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-portfolio-dark.svg"><img width="138" height="40" src="assets/nav-portfolio-light.svg" alt="Portfolio"></picture></a>&nbsp; <a href="https://linkedin.com/in/anubhav-mishra0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-linkedin-dark.svg"><img width="133" height="40" src="assets/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:anubhav09.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-email-dark.svg"><img width="116" height="40" src="assets/nav-email-light.svg" alt="Email"></picture></a>
 </p>
 
 I build products end to end: from bootloaders and programming languages to multi-tenant applications and systems that run on a customer's own infrastructure. I run engineering at **Amvelt Venture Studios**, where I design and ship the ABS product suite.
 
 I care about code that ships, boundaries that hold, and software people can actually use.
 
-<p align="center"><a href="#01--selected-work">Selected work</a> &nbsp; · &nbsp; <a href="#02--learning-tools">Learning tools</a> &nbsp; · &nbsp; <a href="#03--engineering-notes">Engineering notes</a> &nbsp; · &nbsp; <a href="#05--playground">Playground</a></p>
+<p align="center">
+<a href="#01--selected-work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-work-dark.svg"><img width="164" height="40" src="assets/nav-work-light.svg" alt="Selected work"></picture></a>&nbsp; <a href="#02--learning-tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-learning-dark.svg"><img width="167" height="40" src="assets/nav-learning-light.svg" alt="Learning tools"></picture></a>&nbsp; <a href="#03--engineering-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-notes-dark.svg"><img width="191" height="40" src="assets/nav-notes-light.svg" alt="Engineering notes"></picture></a>&nbsp; <a href="#05--playground"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-play-dark.svg"><img width="142" height="40" src="assets/nav-play-light.svg" alt="Playground"></picture></a>
+</p>
 
 ---
 
@@ -232,43 +232,64 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 <br>
 
-<table>
-<tr>
-<td valign="top" width="34%">
-
 **Would defend in an interview**
 
-`TypeScript` · `Next.js`
-`PostgreSQL` · `SQL + RLS`
-`React` · `Node.js`
-`Python` · `FastAPI`
-`Docker` · `Supabase`
-`C` · `Git`
-
-</td>
-<td valign="top" width="33%">
+<table>
+<tr>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/typescript.svg" alt="TypeScript"><br><sub>TypeScript</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/nextjs.svg" alt="Next.js"><br><sub>Next.js</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/postgresql.svg" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/react.svg" alt="React"><br><sub>React</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/nodejs.svg" alt="Node.js"><br><sub>Node.js</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/python.svg" alt="Python"><br><sub>Python</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/fastapi.svg" alt="FastAPI"><br><sub>FastAPI</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/docker.svg" alt="Docker"><br><sub>Docker</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/supabase.svg" alt="Supabase"><br><sub>Supabase</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/c.svg" alt="C"><br><sub>C</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/git.svg" alt="Git"><br><sub>Git</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/ui-database.svg" alt="SQL + RLS"><br><sub>SQL + RLS</sub></td>
+</tr>
+</table>
 
 **Shipped real things with**
 
-`Prisma` · `pnpm` · `Vitest`
-`C++` · `LLVM` · `NASM`
-`Electron` · `WebAssembly`
-`Tailwind` · `MinIO / S3`
-`OpenCV` · `Polars` · `DuckDB`
-`WebAuthn` · `Web Push`
-`WebRTC` · `PeerJS`
-
-</td>
-<td valign="top" width="33%">
+<table>
+<tr>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/prisma.svg" alt="Prisma"><br><sub>Prisma</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/pnpm.svg" alt="pnpm"><br><sub>pnpm</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/vitest.svg" alt="Vitest"><br><sub>Vitest</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/cplusplus.svg" alt="C++"><br><sub>C++</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/llvm.svg" alt="LLVM"><br><sub>LLVM</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/nasm.svg" alt="NASM"><br><sub>NASM</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/electron.svg" alt="Electron"><br><sub>Electron</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/wasm.svg" alt="WebAssembly"><br><sub>WebAssembly</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/tailwindcss.svg" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/minio.svg" alt="MinIO"><br><sub>MinIO</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/amazonwebservices.svg" alt="Amazon S3"><br><sub>Amazon S3</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/opencv.svg" alt="OpenCV"><br><sub>OpenCV</sub></td>
+</tr>
+<tr>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/polars.svg" alt="Polars"><br><sub>Polars</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/duckdb.svg" alt="DuckDB"><br><sub>DuckDB</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/webauthn.svg" alt="WebAuthn"><br><sub>WebAuthn</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/ui-radio.svg" alt="Web Push"><br><sub>Web Push</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/webrtc.svg" alt="WebRTC"><br><sub>WebRTC</sub></td>
+<td align="center" valign="middle" width="16%"><img width="42" height="42" src="assets/tech-icons/ui-users.svg" alt="PeerJS"><br><sub>PeerJS</sub></td>
+</tr>
+</table>
 
 **Currently learning**
 
-`Distributed systems`
-`Observability & tracing`
-`Payments at scale`
-`Kubernetes`
-
-</td>
+<table>
+<tr>
+<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/ui-network.svg" alt="Distributed systems"><br><sub>Distributed systems</sub></td>
+<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/ui-activity.svg" alt="Observability & tracing"><br><sub>Observability &amp; tracing</sub></td>
+<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/ui-credit-card.svg" alt="Payments at scale"><br><sub>Payments at scale</sub></td>
+<td align="center" valign="middle" width="25%"><img width="42" height="42" src="assets/tech-icons/kubernetes.svg" alt="Kubernetes"><br><sub>Kubernetes</sub></td>
 </tr>
 </table>
 
@@ -318,6 +339,8 @@ A size-K min-heap can maintain the best K candidates as you scan. After adding a
 
 Open to remote engineering roles and select freelance projects, especially systems with real customer constraints, self-hosting requirements and data boundaries.
 
-[Portfolio](https://anubhav.kuroex.in/) · [LinkedIn](https://linkedin.com/in/anubhav-mishra0) · [Email](mailto:anubhav09.work@gmail.com)
+<p align="center">
+<a href="https://anubhav.kuroex.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-portfolio-dark.svg"><img width="138" height="40" src="assets/nav-portfolio-light.svg" alt="Portfolio"></picture></a>&nbsp; <a href="https://linkedin.com/in/anubhav-mishra0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-linkedin-dark.svg"><img width="133" height="40" src="assets/nav-linkedin-light.svg" alt="LinkedIn"></picture></a>&nbsp; <a href="mailto:anubhav09.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-email-dark.svg"><img width="116" height="40" src="assets/nav-email-light.svg" alt="Email"></picture></a>
+</p>
 
 <sub>India · IST (UTC+5:30)</sub>
