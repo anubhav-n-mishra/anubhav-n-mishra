@@ -44,6 +44,7 @@ Bootloader, protected mode, round-robin scheduler, in-memory file system and int
 </td>
 </tr>
 </table>
+
 ---
 
 ## 02 / Learning tools
@@ -75,6 +76,7 @@ Bootloader, protected mode, round-robin scheduler, in-memory file system and int
 <td width="23%" valign="middle" align="left"><a href="https://algo.kuroex.in/">Open ↗</a></td>
 </tr>
 </table>
+
 ---
 
 ## 03 / Engineering notes
