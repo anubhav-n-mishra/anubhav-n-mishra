@@ -28,9 +28,10 @@ I care about code that ships, boundaries that hold, and software people can actu
 <tr>
 <td width="25%" align="center" valign="middle"><a href="https://github.com/anubhav-n-mishra/GRAN"><img src="assets/project-logos/gran-wordmark.png" alt="Official GRAN wordmark" width="178"></a></td>
 <td width="75%" valign="middle">
-<strong><a href="https://github.com/anubhav-n-mishra/GRAN">GRAN</a></strong> · Compiler and language<br>
-Experimental statically typed language with a compiler written in GRAN itself. Direct x86-64 executable generation; native Linux x64 compiler and portable Node.js CLI for Windows, macOS and Linux.<br><br>
-<a href="https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing">Testing release</a> · <a href="https://gran.kuroex.in/">Learn GRAN</a> · <a href="https://doc-gran.kuroex.in/">Syntax documentation</a>
+<strong><a href="https://github.com/anubhav-n-mishra/GRAN">GRAN</a></strong> · Programming language &amp; developer ecosystem<br>
+Experimental statically typed language with a self-hosted compiler written in GRAN itself, direct x64 and ARM64 executable generation, six native installer targets across Windows, macOS and Linux, and a portable Node.js CLI.<br><br>
+<a href="https://gran.amvelt.com/">Official live site ↗</a> · <a href="https://github.com/anubhav-n-mishra/GRAN">Compiler source</a> · <a href="https://github.com/anubhav-n-mishra/GRAN/releases/tag/v1.0.0.0-testing">Native downloads (testing)</a><br>
+<a href="https://gran.kuroex.in/">Learn GRAN ↗</a> · <a href="https://doc-gran.kuroex.in/">GRAN by Example ↗</a> · <a href="https://marketplace.visualstudio.com/items?itemName=anubhav-n-mishra.gran-language">VS Code extension</a> · <a href="https://github.com/anubhav-n-mishra/gran-skills">AI agent skills</a>
 </td>
 </tr>
 <tr>
