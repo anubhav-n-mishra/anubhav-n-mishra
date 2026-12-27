@@ -37,7 +37,8 @@ Experimental statically typed language with a compiler written in GRAN itself. D
 <td align="center" valign="middle"><a href="https://terra.amvelt.com/"><img src="assets/project-logos/terra-wordmark.png" alt="Official Terra wordmark" width="164"></a></td>
 <td valign="middle">
 <strong><a href="https://terra.amvelt.com/">Terra</a></strong> · Enterprise product<br>
-Land, legal and approvals software designed for licensed, on-premises delivery. Next.js, PostgreSQL, Supabase, Docker and database-enforced authorization.
+Land, legal and approvals software designed for licensed, on-premises delivery. Next.js, PostgreSQL, Supabase, Docker and database-enforced authorization.<br><br>
+<a href="https://terra.amvelt.com/">Live site ↗</a>
 </td>
 </tr>
 <tr>
@@ -50,14 +51,14 @@ Bootloader, protected mode, round-robin scheduler, in-memory file system and int
 </table>
 
 
-### Live products
+### Products & applications
 
 <table>
 <tr>
-<td width="185" align="center" valign="middle"><a href="https://terra.amvelt.com/"><img width="115" src="assets/project-logos/terra-wordmark.png" alt="Terra"></a><br><a href="https://terra.amvelt.com/"><strong>Terra</strong></a><br><sub>Land and asset management</sub></td>
-<td width="185" align="center" valign="middle"><a href="https://hive.amvelt.com/"><img width="54" src="assets/project-logos/hive.png" alt="ABS Hive"></a><br><a href="https://hive.amvelt.com/"><strong>ABS Hive</strong></a><br><sub>Workspace · sign-in required</sub></td>
-<td width="185" align="center" valign="middle"><a href="https://yuitility.app/"><img width="54" src="assets/project-logos/yuitility.png" alt="Yuitility"></a><br><a href="https://yuitility.app/"><strong>Yuitility</strong></a><br><sub>Local browser tools</sub></td>
-<td width="185" align="center" valign="middle"><a href="https://yaps.amvelt.com/"><img width="54" src="assets/project-logos/yaps.svg" alt="Yaps"></a><br><a href="https://yaps.amvelt.com/"><strong>Yaps</strong></a><br><sub>Video meetings</sub></td>
+<td width="185" align="center" valign="middle"><a href="https://terra.amvelt.com/"><img width="115" src="assets/project-logos/terra-wordmark.png" alt="Terra"></a><br><a href="https://terra.amvelt.com/"><strong>Terra</strong></a><br><sub>Land and asset management</sub><br><a href="https://terra.amvelt.com/">Live site ↗</a></td>
+<td width="185" align="center" valign="middle"><a href="https://hive.amvelt.com/"><img width="54" src="assets/project-logos/hive.png" alt="ABS Hive"></a><br><a href="https://hive.amvelt.com/"><strong>ABS Hive</strong></a><br><sub>Workspace · sign-in required</sub><br><a href="https://hive.amvelt.com/">Live site ↗</a></td>
+<td width="185" align="center" valign="middle"><a href="https://yuitility.app/"><img width="54" src="assets/project-logos/yuitility.png" alt="Yuitility"></a><br><a href="https://yuitility.app/"><strong>Yuitility</strong></a><br><sub>Local browser tools</sub><br><a href="https://yuitility.app/">Live site ↗</a></td>
+<td width="185" align="center" valign="middle"><a href="https://yaps.amvelt.com/"><img width="54" src="assets/project-logos/yaps.svg" alt="Yaps"></a><br><a href="https://yaps.amvelt.com/"><strong>Yaps</strong></a><br><sub>Video meetings</sub><br><a href="https://yaps.amvelt.com/">Live site ↗</a></td>
 </tr>
 </table>
 
@@ -69,27 +70,27 @@ Bootloader, protected mode, round-robin scheduler, in-memory file system and int
 <tr>
 <td width="10%" align="center" valign="middle"><a href="https://sharp.kuroex.in/#playground"><img src="assets/project-logos/sharp.svg" alt="Official SharpTrail mark" width="52"></a></td>
 <td width="67%" valign="middle"><strong><a href="https://sharp.kuroex.in/#playground">SharpTrail</a></strong> · <sub>C# / .NET</sub><br>Hands-on lessons and a browser playground powered by Roslyn and .NET 10.</td>
-<td width="23%" valign="middle" align="left"><a href="https://sharp.kuroex.in/#playground">Open ↗</a><br><a href="https://github.com/anubhav-n-mishra/sharpTrail">Source</a></td>
+<td width="23%" valign="middle" align="left"><a href="https://sharp.kuroex.in/#playground">Live site ↗</a><br><a href="https://github.com/anubhav-n-mishra/sharpTrail">Source</a></td>
 </tr>
 <tr>
 <td width="10%" align="center" valign="middle"><a href="https://rust.kuroex.in/"><img src="assets/project-logos/rust.svg" alt="Official RustTrail mark" width="52"></a></td>
 <td width="67%" valign="middle"><strong><a href="https://rust.kuroex.in/">RustTrail</a></strong> · <sub>Rust</sub><br>Runnable examples, auto-checked exercises and a multi-file workspace; standard-library Rust can run offline.</td>
-<td width="23%" valign="middle" align="left"><a href="https://rust.kuroex.in/">Open ↗</a><br><a href="https://github.com/anubhav-n-mishra/rusttrail">Source</a></td>
+<td width="23%" valign="middle" align="left"><a href="https://rust.kuroex.in/">Live site ↗</a><br><a href="https://github.com/anubhav-n-mishra/rusttrail">Source</a></td>
 </tr>
 <tr>
 <td width="10%" align="center" valign="middle"><a href="https://gran.kuroex.in/"><img src="assets/project-logos/grantrail.png" alt="Official GranTrail mark" width="52"></a></td>
 <td width="67%" valign="middle"><strong><a href="https://gran.kuroex.in/">GranTrail</a></strong> · <sub>GRAN</sub><br>Interactive lessons, exercises, projects and a browser playground using the self-hosted compiler.</td>
-<td width="23%" valign="middle" align="left"><a href="https://gran.kuroex.in/">Open ↗</a><br><a href="https://doc-gran.kuroex.in/">Syntax guide</a></td>
+<td width="23%" valign="middle" align="left"><a href="https://gran.kuroex.in/">Live site ↗</a><br><a href="https://doc-gran.kuroex.in/">Syntax guide</a></td>
 </tr>
 <tr>
 <td width="10%" align="center" valign="middle"><a href="https://arch.kuroex.in/"><img src="assets/project-logos/arch.svg" alt="Official ArcH IT mark" width="52"></a></td>
 <td width="67%" valign="middle"><strong><a href="https://arch.kuroex.in/">ArcH IT</a></strong> · <sub>System design</sub><br>Architecture diagrams, load simulations and design challenges.</td>
-<td width="23%" valign="middle" align="left"><a href="https://arch.kuroex.in/">Open ↗</a><br><a href="https://github.com/anubhav-n-mishra/ArcH_IT">Source</a></td>
+<td width="23%" valign="middle" align="left"><a href="https://arch.kuroex.in/">Live site ↗</a><br><a href="https://github.com/anubhav-n-mishra/ArcH_IT">Source</a></td>
 </tr>
 <tr>
 <td width="10%" align="center" valign="middle"><a href="https://algo.kuroex.in/"><img src="assets/project-logos/algo.svg" alt="Official AlgoTrail mark" width="52"></a></td>
 <td width="67%" valign="middle"><strong><a href="https://algo.kuroex.in/">AlgoTrail</a></strong> · <sub>Algorithms</sub><br>Coding problems, guided explanations, examples and test cases.</td>
-<td width="23%" valign="middle" align="left"><a href="https://algo.kuroex.in/">Open ↗</a></td>
+<td width="23%" valign="middle" align="left"><a href="https://algo.kuroex.in/">Live site ↗</a></td>
 </tr>
 </table>
 
@@ -221,12 +222,12 @@ never competes in search for something it cannot do. `npm run seo:audit` runs as
 
 | Project | What it does | Link |
 | :--- | :--- | :--- |
-| **Terra** | Land, legal and approvals on customer infrastructure | [Product](https://terra.amvelt.com/) |
-| **Seva Sankul** | Public and admin portals delivered through GTO Sky for Rajasthan Police housing | [Visit](https://sevasankul.org/) |
-| **ABS Hive** | Internal workspace, projects, tasks, email, live chat and offline PWA | [Visit (login required)](https://hive.amvelt.com/) |
-| **Yaps** | Full-mesh WebRTC video conferencing with a relay fallback | [Visit](https://yaps.amvelt.com/) |
+| **Terra** | Land, legal and approvals on customer infrastructure | [Live site ↗](https://terra.amvelt.com/) |
+| **Seva Sankul** | Public and admin portals delivered through GTO Sky for Rajasthan Police housing | [Live site ↗](https://sevasankul.org/) |
+| **ABS Hive** | Internal workspace, projects, tasks, email, live chat and offline PWA | [Live site ↗ (login required)](https://hive.amvelt.com/) |
+| **Yaps** | Full-mesh WebRTC video conferencing with a relay fallback | [Live site ↗](https://yaps.amvelt.com/) |
 | **ABS Pathshala** | Multi-tenant school ERP under development | Technical notes above |
-| **Yuitility** | Browser-local PDF, image processing and privacy-focused utilities | [Visit](https://yuitility.app/) |
+| **Yuitility** | Browser-local PDF, image processing and privacy-focused utilities | [Live site ↗](https://yuitility.app/) |
 | **Phexara / Nebula** | Chromium browser project with workspaces, command bar and AI console | [Project](https://phexara.mishraanubhav.me/) |
 
 <details>
