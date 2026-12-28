@@ -80,7 +80,7 @@ Bootloader, protected mode, round-robin scheduler, in-memory file system and int
 </tr>
 <tr>
 <td width="10%" align="center" valign="middle"><a href="https://gran.kuroex.in/"><img src="assets/project-logos/grantrail.png" alt="Official GranTrail mark" width="52"></a></td>
-<td width="67%" valign="middle"><strong><a href="https://gran.kuroex.in/">GranTrail</a></strong> · <sub>GRAN</sub><br>Interactive lessons, exercises, projects and a browser playground using the self-hosted compiler.</td>
+<td width="67%" valign="middle"><strong><a href="https://gran.kuroex.in/">GranTrail</a></strong> · <sub>GRAN</sub><br>A 90-lesson learning platform with an interactive Trail Map and List view, browser compiler/editor, guided exercises and projects.<br>Video lectures with English captions (word highlighting on supported lectures), searchable interactive transcripts, share links and playback resume.<br>Learn by debugging real compiler errors, inspect visual execution traces, review mistakes with spaced repetition, and test understanding through milestone checkpoints and a final assessment.</td>
 <td width="23%" valign="middle" align="left"><a href="https://gran.kuroex.in/">Live site ↗</a><br><a href="https://doc-gran.kuroex.in/">Syntax guide</a></td>
 </tr>
 <tr>
